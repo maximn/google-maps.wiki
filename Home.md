@@ -1,6 +1,6 @@
 This library wraps Google maps API.
 
-You can easily query Google maps for Geocoding, Directions, Elevation, and in the future also Places.
+You can easily query Google maps for Geocoding, Directions, Elevation, and Places.
 
 NEW! Now you can easily show the results on a Static Google Map!
 
