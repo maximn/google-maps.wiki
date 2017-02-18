@@ -6,7 +6,7 @@ NEW! Now you can easily show the results on a Static Google Map!
 
 This Library is well documented and easy to use.
 
-Code sample -
+#Code sample -#
 
 	//Static class use (Directions) (Can be made from static/instance class)
 	DirectionsRequest directionsRequest = new DirectionsRequest()
@@ -78,3 +78,8 @@ Code sample -
 											null);
 
 	Console.WriteLine("Finised! (But wait .. async elevation request should get response soon)");
+
+## Setting the ApiKey ##
+**Option 1** - https://github.com/maximn/google-maps/blob/master/GoogleMapsApi.Test/app.config
+
+**Option 2** - Set the SigningKey as part of the request - https://github.com/maximn/google-maps/blob/99cf8593eb351104d71697f6d817d738a5177f6b/GoogleMapsApi.Test/IntegrationTests/GeocodingTests.cs#L52
