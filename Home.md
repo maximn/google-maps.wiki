@@ -80,6 +80,6 @@ This Library is well documented and easy to use.
 	Console.WriteLine("Finised! (But wait .. async elevation request should get response soon)");
 
 ## Setting the ApiKey ##
-**Option 1** - https://github.com/maximn/google-maps/blob/master/GoogleMapsApi.Test/app.config
+Set the SigningKey as part of the request - https://github.com/maximn/google-maps/blob/99cf8593eb351104d71697f6d817d738a5177f6b/GoogleMapsApi.Test/IntegrationTests/GeocodingTests.cs#L52
 
-**Option 2** - Set the SigningKey as part of the request - https://github.com/maximn/google-maps/blob/99cf8593eb351104d71697f6d817d738a5177f6b/GoogleMapsApi.Test/IntegrationTests/GeocodingTests.cs#L52
+(In tests, you can set it in the `app.config` -  https://github.com/maximn/google-maps/blob/master/GoogleMapsApi.Test/app.config)
